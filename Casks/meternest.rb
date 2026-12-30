@@ -1,9 +1,9 @@
 cask "meternest" do
-  arch arm: "aarch64", intel: "x86_64"
+  arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.2"
-  sha256 arm:   "7eedd78982faa7544b1b29a24f153cc80ff3b3529ec292e41109c1d632b85211",
-         intel: "e5c9f8cc078c001d538a0babc40919c27291d3b8d846d20afa7ebf79ee760167"
+  version "1.0.3"
+  sha256 arm:   "25e862c4302c30186ce907bdd83a17645970f17e55890596b299ca080145810b",
+         intel: "8ff419b7395d649775062f2e00d4fc80b2d6a952a7cf9f8537ee16e09310c001"
 
   url "https://github.com/mishkang/MeterNest/releases/download/v#{version}/MeterNest_#{version}_#{arch}.dmg"
   name "MeterNest"
